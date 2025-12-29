@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mis 15 Años - Annie</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+  background: black;
+}
+
+/* Fondo neón animado */
+.neon-bg {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(270deg, #ff00ff, #00ffff, #ff0080, #00ff00);
+  background-size: 800% 800%;
+  animation: neon 12s ease infinite;
+  z-index: -3;
+}
+@keyframes neon {
+  0% {background-position:0% 50%}
+  50% {background-position:100% 50%}
+  100% {background-position:0% 50%}
+}
+
+/* Luces tipo discoteca */
+.light {
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.6;
+  animation: move 10s infinite alternate;
+  z-index: -2;
+}
+.light1 {background:#ff00ff; top:10%; left:-100px;}
+.light2 {background:#00ffff; bottom:10%; right:-100px;}
+.light3 {background:#ff0080; top:50%; right:-150px;}
+@keyframes move {
+  from {transform: translateY(0);}
+  to {transform: translateY(-200px);}
+}
+
+.section { padding: 30px 15px; }
+
+.card {
+  background: rgba(0,0,0,0.45);
+  border-radius: 20px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 420px;
+  box-shadow: 0 0 20px #ff00ff;
+}
+
+h1 { font-size: 2.5em; text-shadow: 0 0 15px #fff; }
+h2, h3 { margin-top: 0; }
+
+.button {
+  display: inline-block;
+  padding: 15px 25px;
+  margin: 10px;
+  background: #ff00ff;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+  box-shadow: 0 0 15px #00ffff;
+}
+
+iframe { border-radius: 20px; }
+#countdown { font-size: 1.4em; }
+
+/* Tormenta de sobres */
+.envelope {
+  font-size: 60px;
+  animation: floatEnvelope 2.5s ease-in-out infinite;
+}
+@keyframes floatEnvelope {
+  0% {transform: translateY(0);}
+  50% {transform: translateY(-15px);}
+  100% {transform: translateY(0);}
+}
+
+.envelope-rain {
+  position: relative;
+  width: 100%;
+  height: 120px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+.envelope-drop {
+  position: absolute;
+  top: -30px;
+  font-size: 26px;
+  animation: fall linear infinite;
+}
+@keyframes fall {
+  to { transform: translateY(150px); }
+}
+</style>
+</head>
+
+<body>
+
+<div class="neon-bg"></div>
+<div class="light light1"></div>
+<div class="light light2"></div>
+<div class="light light3"></div>
+
+<!-- Música de fondo -->
+<iframe width="0" height="0"
+src="https://www.youtube.com/embed/ith2II5F6zQ?autoplay=1&loop=1&playlist=ith2II5F6zQ"
+allow="autoplay">
+</iframe>
+
+<div class="section">
+  <h1>Mis 15 Años</h1>
+  <h2>Annie ✨</h2>
+</div>
+
+<div class="card">
+  <h2>Annie Geraldine 💖</h2>
+  <p>
+    Desde muy pequeña he soñado con tener una fiesta de 15 muy especial,
+    llena de magia, diversión, amor, alegría y toques únicos,
+    acompañada de las personas más importantes para mí.
+  </p>
+  <p>
+    Ahora que ya queda muy poco para vivir este momento tan especial,
+    quiero invitarte a compartir conmigo este día inolvidable,
+    para que creemos recuerdos hermosos que quedarán guardados
+    para siempre en nuestros corazones.
+  </p>
+</div>
+
+<div class="card">
+  <h3>Bienvenidos 💖</h3>
+  <iframe width="100%" height="315"
+    src="https://www.youtube.com/embed/1JBLjsLFnHo"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<div class="card">
+  <h3>Cuenta regresiva ⏳</h3>
+  <div id="countdown"></div>
+</div>
+
+<div class="card">
+  <p>📅 <strong>7 de Febrero de 2026</strong></p>
+  <p>⏰ <strong>3:00 PM</strong></p>
+  <p>📍 Conjunto Residencial EntreVerde<br>(Salitre - Compensar)</p>
+  <a class="button"
+     href="https://www.google.com/maps/search/?api=1&query=Conjunto+Residencial+EntreVerde+Salitre+Compensar"
+     target="_blank">
+     📍 Ver ubicación
+  </a>
+</div>
+
+<div class="card">
+  <h3>Programa de la Fiesta 🎉</h3>
+  <p>🕒 3:00 PM – Inicio de la recepción</p>
+  <p>👑 4:00 PM – Entrada de la quinceañera y protocolo</p>
+  <p>💃 4:30 PM – Vals</p>
+  <p>🥂 5:00 PM – Brindis</p>
+  <p>📸 5:20 PM – Fotos con la quinceañera</p>
+  <p>🍽️ 6:00 PM – Comida</p>
+  <p>🪩 6:30 PM – 12:00 AM – Hora loca y sorpresas</p>
+  <p>✨ 12:00 AM – Fin de la fiesta</p>
+</div>
+
+<div class="card">
+  <h3>🎨 Colores Reservados</h3>
+  <p>
+    Rosado en todas sus tonalidades,<br>
+    Fucsia y Rojo
+  </p>
+  <p>
+    Ellas con su mejor vestido,<br>
+    <strong>Hermosas lucirán.</strong>
+  </p>
+  <p>
+    Ellos con su mejor traje,<br>
+    <strong>Guapos se verán.</strong>
+  </p>
+</div>
+
+<div class="card">
+  <h3>Tormenta de Sobres 💌</h3>
+  <div class="envelope">✉️</div>
+  <div class="envelope-rain"></div>
+</div>
+
+<div class="card">
+  <p><strong>Plazo hasta el 20 de enero para confirmar tu asistencia</strong></p>
+  <a class="button" href="https://forms.gle/kDWCH8k3JBsXX37V7" target="_blank">
+    Confirmar asistencia
+  </a>
+</div>
+
+<div class="card">
+  <a class="button" href="https://forms.gle/XZJh8Lhr2GdWHfWk6" target="_blank">
+    Dejar mensaje 💌
+  </a>
+</div>
+
+<div class="card">
+  <a class="button"
+     href="https://www.google.com/calendar/render?action=TEMPLATE&text=XV+de+Annie&dates=20260207T200000Z/20260208T020000Z&location=Conjunto+Residencial+EntreVerde">
+    Agendar en el calendario 📆
+  </a>
+</div>
+
+<script>
+/* Cuenta regresiva */
+const eventDate = new Date("February 7, 2026 15:00:00").getTime();
+setInterval(() => {
+  const now = new Date().getTime();
+  const d = eventDate - now;
+  if (d < 0) {
+    document.getElementById("countdown").innerHTML = "¡Hoy es el gran día! 🎉";
+    return;
+  }
+  const days = Math.floor(d / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((d / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((d / (1000 * 60)) % 60);
+  const seconds = Math.floor((d / 1000) % 60);
+  document.getElementById("countdown").innerHTML =
+    `${days} días ${hours}h ${minutes}m ${seconds}s`;
+}, 1000);
+
+/* Lluvia de sobres */
+const rain = document.querySelector(".envelope-rain");
+for (let i = 0; i < 15; i++) {
+  const e = document.createElement("div");
+  e.className = "envelope-drop";
+  e.textContent = "✉️";
+  e.style.left = Math.random() * 100 + "%";
+  e.style.animationDuration = (2 + Math.random() * 3) + "s";
+  e.style.animationDelay = Math.random() * 2 + "s";
+  rain.appendChild(e);
+}
+</script>
+
+</body>
+  </html>
